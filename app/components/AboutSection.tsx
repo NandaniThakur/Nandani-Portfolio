@@ -43,23 +43,25 @@ export default function AboutSection() {
   return (
     <section
       ref={sectionRef}
-      className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-amber-50 to-green-50 relative overflow-hidden"
+      className="py-28 px-4 sm:px-6 lg:px-8 bg-linear-to-b from-white via-slate-50 to-blue-50 relative overflow-hidden"
+      id="about"
     >
       {/* Decorative floating elements */}
-      <div className="absolute top-20 right-10 w-40 h-40 bg-green-200 rounded-full opacity-10 blur-2xl"></div>
-      <div className="absolute bottom-20 left-10 w-32 h-32 bg-blue-200 rounded-full opacity-10 blur-2xl"></div>
+      <div className="absolute top-32 right-20 w-96 h-96 bg-blue-200 rounded-full opacity-8 blur-3xl"></div>
+      <div className="absolute bottom-32 left-20 w-80 h-80 bg-indigo-200 rounded-full opacity-8 blur-3xl"></div>
 
-      <div className="max-w-6xl mx-auto">
+      <div className="max-w-7xl mx-auto">
         {/* Section heading */}
-        <div className="text-center mb-16 scroll-reveal visible">
-          <h2 className="text-4xl sm:text-5xl font-bold text-gray-800 mb-4">
-            About Me
+        <div className="text-center mb-20 scroll-reveal visible">
+          <p className="text-blue-600 font-bold uppercase tracking-widest text-sm mb-4">About Me</p>
+          <h2 className="text-5xl sm:text-6xl font-black text-slate-900 mb-6">
+            Crafting Digital Excellence
           </h2>
-          <div className="w-20 h-1 bg-gradient-to-r from-green-500 to-blue-500 mx-auto rounded-full"></div>
+          <div className="w-24 h-1 bg-linear-to-r from-blue-600 to-indigo-600 mx-auto rounded-full"></div>
         </div>
 
         {/* Content grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           {/* Illustration placeholder card */}
           <div
             ref={(el) => {
@@ -70,24 +72,24 @@ export default function AboutSection() {
             className="scroll-reveal"
           >
             <div className="relative group">
-              {/* Ghibli-style illustrated placeholder */}
-              <div className="bg-gradient-to-br from-blue-100 via-green-100 to-amber-100 rounded-3xl p-8 aspect-square flex items-center justify-center relative overflow-hidden">
+              {/* Enhanced illustrated placeholder */}
+              <div className="bg-linear-to-br from-blue-100 via-slate-100 to-indigo-100 rounded-3xl p-12 aspect-square flex items-center justify-center relative overflow-hidden border border-blue-200 border-opacity-40 shadow-xl">
                 {/* Decorative elements */}
-                <div className="absolute top-4 right-4 text-4xl">🍃</div>
-                <div className="absolute bottom-4 left-4 text-4xl">🌸</div>
-                <div className="absolute top-1/2 right-0 text-6xl opacity-20">🌙</div>
+                <div className="absolute top-8 right-8 text-5xl animate-bounce" style={{ animationDelay: '0s' }}>🍃</div>
+                <div className="absolute bottom-8 left-8 text-5xl animate-bounce" style={{ animationDelay: '1s' }}>🌸</div>
+                <div className="absolute top-1/2 -right-10 text-7xl opacity-15">✨</div>
 
-                {/* Placeholder text */}
+                {/* Placeholder content */}
                 <div className="text-center z-10">
-                  <p className="text-6xl mb-2">👩‍💻</p>
-                  <p className="text-gray-600 font-medium">
-                    [ Creative illustration would go here ]
+                  <p className="text-6xl mb-2">👩🏻💻</p>
+                  <p className="text-slate-600 font-semibold text-lg">
+                    Building the future
                   </p>
                 </div>
               </div>
 
               {/* Hover glow effect */}
-              <div className="absolute inset-0 bg-gradient-to-br from-green-300 to-blue-300 rounded-3xl opacity-0 group-hover:opacity-20 blur-xl transition-opacity duration-300"></div>
+              <div className="absolute inset-0 bg-linear-to-br from-blue-400 to-indigo-400 rounded-3xl opacity-0 group-hover:opacity-15 blur-2xl transition-opacity duration-300"></div>
             </div>
           </div>
 
@@ -100,53 +102,52 @@ export default function AboutSection() {
             }}
             className="scroll-reveal"
           >
-            <div className="bg-white bg-opacity-60 backdrop-blur-sm rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-green-200 border-opacity-30">
-              <h3 className="text-2xl font-bold text-gray-800 mb-6">
-                Crafting Digital Experiences
+            <div className="bg-white bg-opacity-70 backdrop-blur-md rounded-3xl p-10 shadow-xl hover:shadow-2xl transition-all duration-300 border border-blue-200 border-opacity-30">
+              <h3 className="text-3xl font-black text-slate-900 mb-8">
+                Hey there! 👋
               </h3>
 
-              <p className="text-gray-700 mb-4 leading-relaxed">
-                I'm a passionate full-stack developer with a love for building beautiful,
-                functional applications. With expertise in modern web technologies and DevOps,
-                I bridge the gap between stunning design and robust architecture.
+              <p className="text-slate-700 mb-6 leading-relaxed text-lg">
+                I'm a passionate full-stack developer with expertise in building modern, scalable web applications. 
+                With deep knowledge of DevOps and cloud infrastructure, I bridge beautiful design with robust engineering.
               </p>
 
-              <p className="text-gray-700 mb-6 leading-relaxed">
-                When I'm not coding, you'll find me exploring new technologies, contributing
-                to open-source projects, or drawing inspiration from nature and art—much like
-                the gentle worlds of Studio Ghibli.
+              <p className="text-slate-700 mb-8 leading-relaxed text-lg">
+                I'm driven by solving complex problems elegantly and creating experiences that delight users. 
+                When not coding, you'll find me exploring new technologies or learning from the creative world around me.
               </p>
 
               {/* Skills list */}
-              <div className="mb-6">
-                <h4 className="font-semibold text-gray-800 mb-3">Key Skills:</h4>
-                <div className="flex flex-wrap gap-2">
+              <div className="mb-8">
+                <h4 className="font-black text-slate-900 mb-4 text-lg">Core Expertise:</h4>
+                <div className="grid grid-cols-3 gap-3">
                   {[
-                    'React',
-                    'Next.js',
-                    'TypeScript',
-                    'Tailwind CSS',
-                    'Node.js',
-                    'Docker',
-                    'AWS',
-                    'DevOps',
-                  ].map((skill) => (
-                    <span
-                      key={skill}
-                      className="px-4 py-2 bg-gradient-to-r from-green-100 to-blue-100 text-green-700 rounded-full text-sm font-medium hover:from-green-200 hover:to-blue-200 transition-all duration-300"
+                    '⚛️ React & Next.js',
+                    '🔷 TypeScript',
+                    '🎨 Tailwind CSS',
+                    '🟢 Node.js',
+                    '🐳 Docker & K8s',
+                    '☁️ AWS & Cloud',
+                    '⚙️ CI/CD Pipelines',
+                    '🛠️ DevOps Practices',
+                    '🗄️ Databases (SQL & NoSQL)' ,
+                  ].map((skill, idx) => (
+                    <div
+                      key={idx}
+                      className="px-4 py-3 bg-linear-to-r from-blue-100 to-indigo-100 text-slate-700 rounded-xl text-sm font-bold hover:from-blue-200 hover:to-indigo-200 transition-all duration-300 transform hover:scale-105 cursor-default border border-blue-300 border-opacity-30"
                     >
                       {skill}
-                    </span>
+                    </div>
                   ))}
                 </div>
               </div>
 
               {/* CTA link */}
               <a
-                href="#contact"
-                className="inline-block px-6 py-3 text-green-700 font-semibold hover:text-green-600 transition-colors duration-300"
+                href="https://drive.google.com/file/d/1hbsvGNkoE-RhZIL-TX902zmdJMTvjLY3/view?usp=sharing"
+                className="inline-block px-8 py-4 text-blue-600 font-black text-lg hover:text-indigo-600 transition-colors duration-300 group"
               >
-                Let's work together →
+                Explore my resume <span className="group-hover:translate-x-2 inline-block transition-transform duration-300">→</span>
               </a>
             </div>
           </div>

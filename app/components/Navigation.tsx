@@ -31,37 +31,38 @@ export default function Navigation() {
     <nav
       className={`fixed top-0 w-full z-50 transition-all duration-300 ${
         isScrolled
-          ? 'bg-white bg-opacity-80 backdrop-blur-md shadow-lg'
-          : 'bg-gradient-to-b from-white via-white to-transparent'
+          ? 'bg-white bg-opacity-90 backdrop-blur-md shadow-md border-b border-slate-100'
+          : 'bg-transparent'
       }`}
     >
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <a
             href="#"
-            className="text-2xl font-bold bg-gradient-to-r from-green-600 to-blue-600 text-transparent bg-clip-text hover:from-green-500 hover:to-blue-500 transition-all duration-300"
+            className="text-2xl font-black bg-linear-to-r from-blue-600 to-indigo-600 text-transparent bg-clip-text hover:from-indigo-600 hover:to-blue-600 transition-all duration-300"
           >
             ✨ Nandani
           </a>
 
           {/* Desktop menu */}
-          <div className="hidden md:flex items-center gap-8">
-            <a
-              href="#"
-              className="text-gray-700 hover:text-green-600 transition-colors font-medium"
-            >
-              About
-            </a>
+          <div className="hidden md:flex items-center gap-2">
+            
             <a
               href="#projects"
-              className="text-gray-700 hover:text-green-600 transition-colors font-medium"
+              className="px-4 py-2 text-slate-700 hover:text-blue-600 transition-colors font-bold text-sm"
             >
               Projects
             </a>
             <a
+              href="#about"
+              className="px-4 py-2 text-slate-700 hover:text-blue-600 transition-colors font-bold text-sm"
+            >
+              About
+            </a>
+            <a
               href="#contact"
-              className="px-6 py-2 bg-gradient-to-r from-green-500 to-blue-500 text-white rounded-full font-semibold hover:shadow-lg transition-all duration-300 transform hover:scale-105"
+              className="px-6 py-2 ml-4 bg-linear-to-r from-blue-600 to-indigo-600 text-white rounded-full font-bold text-sm hover:shadow-lg transition-all duration-300 transform hover:scale-105"
             >
               Contact
             </a>
@@ -70,10 +71,10 @@ export default function Navigation() {
           {/* Mobile menu button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden p-2 rounded-lg hover:bg-gray-100 transition-colors"
+            className="md:hidden p-2 rounded-lg hover:bg-slate-100 transition-colors"
           >
             <svg
-              className="w-6 h-6"
+              className="w-6 h-6 text-slate-700"
               fill="none"
               stroke="currentColor"
               viewBox="0 0 24 24"
@@ -94,25 +95,25 @@ export default function Navigation() {
 
         {/* Mobile menu */}
         {isOpen && (
-          <div className="md:hidden pb-4 animate-slideInUp">
+          <div className="md:hidden pb-6 space-y-2 animate-slideInUp bg-white bg-opacity-90 backdrop-blur-md rounded-b-2xl">
             <a
               href="#"
               onClick={handleNavClick}
-              className="block py-2 text-gray-700 hover:text-green-600 transition-colors font-medium"
+              className="block px-4 py-3 text-slate-700 hover:text-blue-600 transition-colors font-semibold"
             >
               About
             </a>
             <a
               href="#projects"
               onClick={handleNavClick}
-              className="block py-2 text-gray-700 hover:text-green-600 transition-colors font-medium"
+              className="block px-4 py-3 text-slate-700 hover:text-blue-600 transition-colors font-semibold"
             >
               Projects
             </a>
             <a
               href="#contact"
               onClick={handleNavClick}
-              className="block mt-4 px-6 py-2 bg-gradient-to-r from-green-500 to-blue-500 text-white rounded-full font-semibold hover:shadow-lg transition-all duration-300 text-center"
+              className="block mx-4 px-6 py-3 bg-linear-to-r from-blue-600 to-indigo-600 text-white rounded-full font-bold hover:shadow-lg transition-all duration-300 text-center"
             >
               Contact
             </a>

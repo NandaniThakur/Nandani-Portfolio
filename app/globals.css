@@ -1,8 +1,12 @@
+
+
+
+
 @import "tailwindcss";
 
 :root {
-  --background: #f5f1e8;
-  --foreground: #2d2d2d;
+  --background: #fafaf9;
+  --foreground: #1a1a1a;
 }
 
 @theme inline {
@@ -14,15 +18,17 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #1a1a1a;
-    --foreground: #e8e4d8;
+    --background: #0f172a;
+    --foreground: #f8fafc;
   }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  font-smooth: antialiased;
+  -webkit-font-smoothing: antialiased;
 }
 
 /* Smooth scroll behavior */
@@ -36,7 +42,27 @@ html {
     transform: translateY(0px);
   }
   50% {
-    transform: translateY(-20px);
+    transform: translateY(-15px);
+  }
+}
+
+/* Smooth scale pulse */
+@keyframes scalePulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.02);
+  }
+}
+
+/* Shimmer effect */
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
   }
 }
 
@@ -75,11 +101,11 @@ html {
 }
 
 .float {
-  animation: float 3s ease-in-out infinite;
+  animation: float 3.5s ease-in-out infinite;
 }
 
 .fade-in {
-  animation: fadeIn 1s ease-out;
+  animation: fadeIn 1.2s ease-out;
 }
 
 .glow-button {
@@ -90,14 +116,37 @@ html {
   animation: slideInUp 0.8s ease-out;
 }
 
+.scale-pulse {
+  animation: scalePulse 2s ease-in-out infinite;
+}
+
 /* Scroll reveal animation */
 .scroll-reveal {
   opacity: 0;
-  transform: translateY(30px);
-  transition: all 0.8s ease-out;
+  transform: translateY(40px);
+  transition: all 0.9s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .scroll-reveal.visible {
   opacity: 1;
   transform: translateY(0);
 }
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(59, 130, 246, 0.4);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(59, 130, 246, 0.6);
+}
+
